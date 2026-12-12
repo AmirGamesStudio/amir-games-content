@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "_comment": "Generated from tools/content/cosmetics_plan.json. Skins per category (character, stick, rope); an entry whose files are missing shows Coming soon. Fields: docs/CONTENT_SCHEMAS.md > cosmetics.json.",
+  "items": [
+    {
+      "id": "outfit_messenger",
+      "category": "character",
+      "name_key": "COSMETIC_OUTFIT_MESSENGER",
+      "rarity": "common",
+      "price": { "currency": "coins", "amount": 0 },
+      "owned_by_default": true,
+      "enabled": true,
+      "model": "res://assets/characters/walker.glb",
+      "look": {}
+    },
+    {
+      "id": "outfit_mountaineer",
+      "category": "character",
+      "name_key": "COSMETIC_OUTFIT_MOUNTAINEER",
+      "rarity": "rare",
+      "price": { "currency": "coins", "amount": 900 },
+      "owned_by_default": false,
+      "enabled": true,
+      "model": "res://assets/characters/walker.glb",
+      "look": { "hue_deg": 155, "saturation": 0.85, "value": 0.95, "tint": "#f2e6d0" }
+    },
+    {
+      "id": "outfit_night_rider",
+      "category": "character",
+      "name_key": "COSMETIC_OUTFIT_NIGHT_RIDER",
+      "rarity": "epic",
+      "price": { "currency": "crystals", "amount": 20 },
+      "owned_by_default": false,
+      "enabled": true,
+      "model": "res://assets/characters/walker.glb",
+      "look": { "hue_deg": 230, "saturation": 0.7, "value": 0.55, "tint": "#c8d4ff" }
+    },
+    {
+      "id": "outfit_frost_guard",
+      "category": "character",
+      "name_key": "COSMETIC_OUTFIT_FROST_GUARD",
+      "rarity": "legendary",
+      "price": { "currency": "crystals", "amount": 35 },
+      "owned_by_default": false,
+      "enabled": true,
+      "model": "res://assets/characters/walker.glb",
+      "look": { "hue_deg": 190, "saturation": 0.45, "value": 1.35, "tint": "#e8f6ff" }
+    },
+    {
+      "id": "outfit_explorer",
+      "category": "character",
+      "name_key": "COSMETIC_OUTFIT_EXPLORER",
+      "rarity": "epic",
+      "price": { "currency": "crystals", "amount": 30 },
+      "owned_by_default": false,
+      "enabled": true,
+      "model": "res://assets/characters/skins/explorer.glb",
+      "look": {}
+    },
+    {
+      "id": "stick_ash",
+      "category": "stick",
+      "name_key": "COSMETIC_STICK_ASH",
+      "rarity": "common",
+      "price": { "currency": "coins", "amount": 0 },
+      "owned_by_default": true,
+      "enabled": true,
+      "look": {}
+    },
+    {
+      "id": "stick_walnut",
+      "category": "stick",
+      "name_key": "COSMETIC_STICK_WALNUT",
+      "rarity": "common",
+      "price": { "currency": "coins", "amount": 600 },
+      "owned_by_default": false,
+      "enabled": true,
+      "look": { "tint": "#6b4a36", "saturation": 0.9, "roughness": 0.55 }
+    },
+    {
+      "id": "stick_birch",
+      "category": "stick",
+      "name_key": "COSMETIC_STICK_BIRCH",
+      "rarity": "rare",
+      "price": { "currency": "coins", "amount": 900 },
+      "owned_by_default": false,
+      "enabled": true,
+      "look": { "tint": "#efe9dc", "saturation": 0.15, "marks": 0.85, "mark_color": "#2b2620" }
+    },
+    {
+      "id": "stick_bamboo",
+      "category": "stick",
+      "name_key": "COSMETIC_STICK_BAMBOO",
+      "rarity": "rare",
+      "price": { "currency": "coins", "amount": 1200 },
+      "owned_by_default": false,
+      "enabled": true,
+      "look": { "tint": "#d9c27a", "saturation": 1.1, "roughness": 0.4, "bands": 7, "band_width": 0.014, "band_color": "#8f7a3c" }
+    },
+    {
+      "id": "stick_iron",
+      "category": "stick",
+      "name_key": "COSMETIC_STICK_IRON",
+      "rarity": "epic",
+      "price": { "currency": "crystals", "amount": 25 },
+      "owned_by_default": false,
+      "enabled": true,
+      "look": { "tint": "#7a5a42", "bands": 5, "band_width": 0.03, "band_color": "#5d6266", "band_metal": 1 }
+    },
+    {
+      "id": "stick_carved",
+      "category": "stick",
+      "name_key": "COSMETIC_STICK_CARVED",
+      "rarity": "legendary",
+      "price": { "currency": "crystals", "amount": 40 },
+      "owned_by_default": false,
+      "enabled": true,
+      "texture": "res://assets/cosmetics/sticks/carved_albedo.jpg",
+      "look": {}
+    },
+    {
+      "id": "rope_hemp",
+      "category": "rope",
+      "name_key": "COSMETIC_ROPE_HEMP",
+      "rarity": "common",
+      "price": { "currency": "coins", "amount": 0 },
+      "owned_by_default": true,
+      "enabled": true,
+      "look": {}
+    },
+    {
+      "id": "rope_dark",
+      "category": "rope",
+      "name_key": "COSMETIC_ROPE_DARK",
+      "rarity": "common",
+      "price": { "currency": "coins", "amount": 500 },
+      "owned_by_default": false,
+      "enabled": true,
+      "look": { "tint": "#4a4038", "saturation": 0.6 }
+    },
+    {
+      "id": "rope_blue",
+      "category": "rope",
+      "name_key": "COSMETIC_ROPE_BLUE",
+      "rarity": "rare",
+      "price": { "currency": "coins", "amount": 800 },
+      "owned_by_default": false,
+      "enabled": true,
+      "look": { "tint": "#5b7fb8", "saturation": 0.2, "stripes": 1, "stripe_color": "#e8e4d8", "stripe_count": 2 }
+    },
+    {
+      "id": "rope_climbing",
+      "category": "rope",
+      "name_key": "COSMETIC_ROPE_CLIMBING",
+      "rarity": "rare",
+      "price": { "currency": "coins", "amount": 1000 },
+      "owned_by_default": false,
+      "enabled": true,
+      "look": { "tint": "#c23a2e", "saturation": 0.2, "stripes": 1, "stripe_color": "#f2efe6", "stripe_count": 3 }
+    },
+    {
+      "id": "rope_golden",
+      "category": "rope",
+      "name_key": "COSMETIC_ROPE_GOLDEN",
+      "rarity": "legendary",
+      "price": { "currency": "crystals", "amount": 30 },
+      "owned_by_default": false,
+      "enabled": true,
+      "look": { "tint": "#e0b04a", "saturation": 0.4, "sheen": 0.8, "roughness": 0.35 }
+    },
+    {
+      "id": "rope_braided",
+      "category": "rope",
+      "name_key": "COSMETIC_ROPE_BRAIDED",
+      "rarity": "epic",
+      "price": { "currency": "crystals", "amount": 20 },
+      "owned_by_default": false,
+      "enabled": true,
+      "texture": "res://assets/cosmetics/ropes/braided_albedo.jpg",
+      "look": {}
+    }
+  ]
+}

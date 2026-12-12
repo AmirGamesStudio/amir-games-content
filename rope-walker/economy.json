@@ -10,20 +10,6 @@
     { "id": "freeze_resist", "price_coins": 40, "unlock_level": 44, "whole_level": true }
   ],
   "pre_level": { "arming": true, "max_per_item": 1 },
-  "cosmetics": {
-    "sticks": [
-      { "id": "stick_ash", "price": { "currency": "coins", "amount": 0 }, "starter": true },
-      { "id": "stick_walnut", "price": { "currency": "coins", "amount": 600 } },
-      { "id": "stick_bamboo", "price": { "currency": "coins", "amount": 1200 } },
-      { "id": "stick_silver", "price": { "currency": "crystals", "amount": 25 } }
-    ],
-    "outfits": [
-      { "id": "outfit_messenger", "price": { "currency": "coins", "amount": 0 }, "starter": true },
-      { "id": "outfit_mountaineer", "price": { "currency": "coins", "amount": 900 } },
-      { "id": "outfit_night_rider", "price": { "currency": "crystals", "amount": 20 } },
-      { "id": "outfit_frost_guard", "price": { "currency": "crystals", "amount": 35 } }
-    ]
-  },
   "iap": [
     { "id": "remove_ads", "price_eur": 1.99, "grants": { "remove_ads": true } },
     { "id": "coins_small", "price_eur": 0.99, "grants": { "coins": 500 } },

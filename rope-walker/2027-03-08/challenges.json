@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "start": "2027-03-08",
+  "period_days": 14,
+  "challenges": [
+    { "id": "c7_1", "stat": "stars_earned", "target": 8, "difficulty": "easy", "reward": 50 },
+    { "id": "c7_2", "stat": "daily_claimed", "target": 3, "difficulty": "easy", "reward": 50 },
+    { "id": "c7_3", "stat": "shoo_used", "target": 1, "difficulty": "easy", "reward": 50 },
+    { "id": "c7_4", "stat": "items_used", "target": 1, "difficulty": "easy", "reward": 50 },
+    { "id": "c7_5", "stat": "wind_resist_used", "target": 2, "difficulty": "normal", "reward": 120 },
+    { "id": "c7_6", "stat": "levels_no_slip", "target": 4, "difficulty": "normal", "reward": 120 },
+    { "id": "c7_7", "stat": "levels_completed", "target": 20, "difficulty": "hard", "reward": 210 },
+    { "id": "c7_8", "stat": "fast_seconds", "target": 240, "difficulty": "hard", "reward": 210 },
+    {
+      "id": "c7_9",
+      "stat": "bosses_cleared",
+      "target": 3,
+      "difficulty": "very_hard",
+      "reward": { "currency": "crystals", "amount": 3 }
+    },
+    {
+      "id": "c7_10",
+      "stat": "level_seconds_left",
+      "target": 25,
+      "difficulty": "extreme",
+      "reward": { "currency": "crystals", "amount": 5 }
+    }
+  ]
+}

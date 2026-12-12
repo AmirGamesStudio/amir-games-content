@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "start": "2027-02-22",
+  "period_days": 14,
+  "challenges": [
+    { "id": "c6_1", "stat": "fast_seconds", "target": 40, "difficulty": "easy", "reward": 50 },
+    { "id": "c6_2", "stat": "coins_earned", "target": 130, "difficulty": "easy", "reward": 50 },
+    { "id": "c6_3", "stat": "levels_completed", "target": 4, "difficulty": "easy", "reward": 50 },
+    { "id": "c6_4", "stat": "items_used", "target": 1, "difficulty": "easy", "reward": 50 },
+    { "id": "c6_5", "stat": "level_seconds_left", "target": 10, "difficulty": "normal", "reward": 110 },
+    { "id": "c6_6", "stat": "daily_claimed", "target": 5, "difficulty": "normal", "reward": 110 },
+    { "id": "c6_7", "stat": "bosses_cleared", "target": 2, "difficulty": "hard", "reward": 200 },
+    { "id": "c6_8", "stat": "freeze_resist_used", "target": 2, "difficulty": "hard", "reward": 200 },
+    {
+      "id": "c6_9",
+      "stat": "levels_no_continue",
+      "target": 20,
+      "difficulty": "very_hard",
+      "reward": { "currency": "crystals", "amount": 3 }
+    },
+    {
+      "id": "c6_10",
+      "stat": "levels_no_slip",
+      "target": 20,
+      "difficulty": "extreme",
+      "reward": { "currency": "crystals", "amount": 5 }
+    }
+  ]
+}

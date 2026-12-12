@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "start": "2027-02-08",
+  "period_days": 14,
+  "challenges": [
+    { "id": "c5_1", "stat": "three_star_levels", "target": 2, "difficulty": "easy", "reward": 50 },
+    { "id": "c5_2", "stat": "levels_no_continue", "target": 2, "difficulty": "easy", "reward": 50 },
+    { "id": "c5_3", "stat": "rounds_played", "target": 6, "difficulty": "easy", "reward": 50 },
+    { "id": "c5_4", "stat": "levels_completed", "target": 4, "difficulty": "easy", "reward": 50 },
+    { "id": "c5_5", "stat": "level_seconds_left", "target": 10, "difficulty": "normal", "reward": 110 },
+    { "id": "c5_6", "stat": "fast_seconds", "target": 110, "difficulty": "normal", "reward": 110 },
+    { "id": "c5_7", "stat": "coins_earned", "target": 740, "difficulty": "hard", "reward": 190 },
+    { "id": "c5_8", "stat": "freeze_resist_used", "target": 2, "difficulty": "hard", "reward": 190 },
+    {
+      "id": "c5_9",
+      "stat": "stars_earned",
+      "target": 55,
+      "difficulty": "very_hard",
+      "reward": { "currency": "crystals", "amount": 3 }
+    },
+    {
+      "id": "c5_10",
+      "stat": "bosses_cleared",
+      "target": 5,
+      "difficulty": "extreme",
+      "reward": { "currency": "crystals", "amount": 5 }
+    }
+  ]
+}

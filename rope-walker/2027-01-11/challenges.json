@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "start": "2027-01-11",
+  "period_days": 14,
+  "challenges": [
+    { "id": "c3_1", "stat": "daily_claimed", "target": 3, "difficulty": "easy", "reward": 45 },
+    { "id": "c3_2", "stat": "levels_completed", "target": 3, "difficulty": "easy", "reward": 45 },
+    { "id": "c3_3", "stat": "coins_earned", "target": 110, "difficulty": "easy", "reward": 45 },
+    { "id": "c3_4", "stat": "levels_no_continue", "target": 2, "difficulty": "easy", "reward": 45 },
+    { "id": "c3_5", "stat": "items_used", "target": 3, "difficulty": "normal", "reward": 100 },
+    { "id": "c3_6", "stat": "freeze_resist_used", "target": 1, "difficulty": "normal", "reward": 100 },
+    { "id": "c3_7", "stat": "fast_seconds", "target": 200, "difficulty": "hard", "reward": 180 },
+    { "id": "c3_8", "stat": "rounds_played", "target": 30, "difficulty": "hard", "reward": 180 },
+    {
+      "id": "c3_9",
+      "stat": "shoo_used",
+      "target": 6,
+      "difficulty": "very_hard",
+      "reward": { "currency": "crystals", "amount": 2 }
+    },
+    {
+      "id": "c3_10",
+      "stat": "three_star_levels",
+      "target": 25,
+      "difficulty": "extreme",
+      "reward": { "currency": "crystals", "amount": 4 }
+    }
+  ]
+}

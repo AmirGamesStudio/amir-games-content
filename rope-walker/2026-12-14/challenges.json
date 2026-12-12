@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "start": "2026-12-14",
+  "period_days": 14,
+  "challenges": [
+    { "id": "c1_1", "stat": "levels_no_continue", "target": 2, "difficulty": "easy", "reward": 40 },
+    { "id": "c1_2", "stat": "levels_no_slip", "target": 1, "difficulty": "easy", "reward": 40 },
+    { "id": "c1_3", "stat": "stars_earned", "target": 6, "difficulty": "easy", "reward": 40 },
+    { "id": "c1_4", "stat": "items_used", "target": 1, "difficulty": "easy", "reward": 40 },
+    { "id": "c1_5", "stat": "shoo_used", "target": 2, "difficulty": "normal", "reward": 90 },
+    { "id": "c1_6", "stat": "coins_earned", "target": 300, "difficulty": "normal", "reward": 90 },
+    { "id": "c1_7", "stat": "wind_resist_used", "target": 4, "difficulty": "hard", "reward": 160 },
+    { "id": "c1_8", "stat": "levels_completed", "target": 15, "difficulty": "hard", "reward": 160 },
+    {
+      "id": "c1_9",
+      "stat": "fast_seconds",
+      "target": 300,
+      "difficulty": "very_hard",
+      "reward": { "currency": "crystals", "amount": 2 }
+    },
+    {
+      "id": "c1_10",
+      "stat": "three_star_levels",
+      "target": 20,
+      "difficulty": "extreme",
+      "reward": { "currency": "crystals", "amount": 4 }
+    }
+  ]
+}

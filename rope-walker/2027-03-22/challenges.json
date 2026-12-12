@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "start": "2027-03-22",
+  "period_days": 14,
+  "challenges": [
+    { "id": "c8_1", "stat": "items_used", "target": 1, "difficulty": "easy", "reward": 55 },
+    { "id": "c8_2", "stat": "level_seconds_left", "target": 5, "difficulty": "easy", "reward": 55 },
+    { "id": "c8_3", "stat": "rounds_played", "target": 7, "difficulty": "easy", "reward": 55 },
+    { "id": "c8_4", "stat": "three_star_levels", "target": 3, "difficulty": "easy", "reward": 55 },
+    { "id": "c8_5", "stat": "daily_claimed", "target": 5, "difficulty": "normal", "reward": 120 },
+    { "id": "c8_6", "stat": "bosses_cleared", "target": 1, "difficulty": "normal", "reward": 120 },
+    { "id": "c8_7", "stat": "levels_no_slip", "target": 9, "difficulty": "hard", "reward": 220 },
+    { "id": "c8_8", "stat": "fast_seconds", "target": 260, "difficulty": "hard", "reward": 220 },
+    {
+      "id": "c8_9",
+      "stat": "freeze_resist_used",
+      "target": 4,
+      "difficulty": "very_hard",
+      "reward": { "currency": "crystals", "amount": 3 }
+    },
+    {
+      "id": "c8_10",
+      "stat": "stars_earned",
+      "target": 100,
+      "difficulty": "extreme",
+      "reward": { "currency": "crystals", "amount": 5 }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "start": "2026-12-28",
+  "period_days": 14,
+  "challenges": [
+    { "id": "c2_1", "stat": "fast_seconds", "target": 30, "difficulty": "easy", "reward": 40 },
+    { "id": "c2_2", "stat": "levels_no_slip", "target": 1, "difficulty": "easy", "reward": 40 },
+    { "id": "c2_3", "stat": "levels_completed", "target": 3, "difficulty": "easy", "reward": 40 },
+    { "id": "c2_4", "stat": "three_star_levels", "target": 2, "difficulty": "easy", "reward": 40 },
+    { "id": "c2_5", "stat": "rounds_played", "target": 13, "difficulty": "normal", "reward": 95 },
+    { "id": "c2_6", "stat": "level_seconds_left", "target": 10, "difficulty": "normal", "reward": 95 },
+    { "id": "c2_7", "stat": "freeze_resist_used", "target": 2, "difficulty": "hard", "reward": 170 },
+    { "id": "c2_8", "stat": "levels_no_continue", "target": 11, "difficulty": "hard", "reward": 170 },
+    {
+      "id": "c2_9",
+      "stat": "bosses_cleared",
+      "target": 3,
+      "difficulty": "very_hard",
+      "reward": { "currency": "crystals", "amount": 2 }
+    },
+    {
+      "id": "c2_10",
+      "stat": "daily_claimed",
+      "target": 14,
+      "difficulty": "extreme",
+      "reward": { "currency": "crystals", "amount": 4 }
+    }
+  ]
+}
