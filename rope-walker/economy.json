@@ -2,7 +2,7 @@
   "version": 1,
   "_comment": "Generated from tools/content/economy_plan.json. Fields: docs/CONTENT_SCHEMAS.md > economy.json.",
   "continues": { "max": 5, "free": 2, "prices": [50, 75, 100] },
-  "level_reward": { "first_clear_coins": 10, "coins_per_star": 5, "boss_multiplier": 3, "boss_first_clear_crystals": 1 },
+  "level_reward": { "first_clear_coins": 20, "coins_per_star": 10, "boss_multiplier": 3, "boss_first_clear_crystals": 1 },
   "crystal_rewards": { "season_all_three_stars": 5 },
   "items": [
     { "id": "wind_resist", "price_coins": 40, "unlock_level": 2, "duration_s": 20 },
@@ -23,6 +23,7 @@
       "grants": { "coins": 400, "crystals": 5, "cosmetic": "outfit_mountaineer" }
     }
   ],
-  "shop_ads": { "free_gift_share": 0.5, "daily_cap": 6, "coins_per_claim": 40, "cooldown_s": 600 },
-  "interstitial": { "every_levels": 3, "min_gap_s": 180, "first_level": 4, "after_fail": false, "in_boss": false, "on_menu_return": true }
+  "shop_ads": { "free_gift_share": 0.5, "daily_cap": 6, "coins_per_claim": 20, "cooldown_s": 600 },
+  "interstitial": { "every_levels": 3, "min_gap_s": 180, "first_level": 4, "after_fail": false, "in_boss": false, "on_menu_return": true },
+  "freeplay": { "continue_coins": 100, "continue_ad": true, "coins_per_100m": 4, "coins_cap": 120 }
 }

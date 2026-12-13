@@ -18,7 +18,7 @@
       "category": "character",
       "name_key": "COSMETIC_OUTFIT_MOUNTAINEER",
       "rarity": "rare",
-      "price": { "currency": "coins", "amount": 900 },
+      "price": { "currency": "coins", "amount": 2000 },
       "owned_by_default": false,
       "enabled": true,
       "model": "res://assets/characters/walker.glb",
@@ -72,7 +72,7 @@
       "category": "stick",
       "name_key": "COSMETIC_STICK_WALNUT",
       "rarity": "common",
-      "price": { "currency": "coins", "amount": 600 },
+      "price": { "currency": "coins", "amount": 1400 },
       "owned_by_default": false,
       "enabled": true,
       "look": { "tint": "#6b4a36", "saturation": 0.9, "roughness": 0.55 }
@@ -82,7 +82,7 @@
       "category": "stick",
       "name_key": "COSMETIC_STICK_BIRCH",
       "rarity": "rare",
-      "price": { "currency": "coins", "amount": 900 },
+      "price": { "currency": "coins", "amount": 1800 },
       "owned_by_default": false,
       "enabled": true,
       "look": { "tint": "#efe9dc", "saturation": 0.15, "marks": 0.85, "mark_color": "#2b2620" }
@@ -92,7 +92,7 @@
       "category": "stick",
       "name_key": "COSMETIC_STICK_BAMBOO",
       "rarity": "rare",
-      "price": { "currency": "coins", "amount": 1200 },
+      "price": { "currency": "coins", "amount": 2500 },
       "owned_by_default": false,
       "enabled": true,
       "look": { "tint": "#d9c27a", "saturation": 1.1, "roughness": 0.4, "bands": 7, "band_width": 0.014, "band_color": "#8f7a3c" }
@@ -133,7 +133,7 @@
       "category": "rope",
       "name_key": "COSMETIC_ROPE_DARK",
       "rarity": "common",
-      "price": { "currency": "coins", "amount": 500 },
+      "price": { "currency": "coins", "amount": 1200 },
       "owned_by_default": false,
       "enabled": true,
       "look": { "tint": "#4a4038", "saturation": 0.6 }
@@ -143,7 +143,7 @@
       "category": "rope",
       "name_key": "COSMETIC_ROPE_BLUE",
       "rarity": "rare",
-      "price": { "currency": "coins", "amount": 800 },
+      "price": { "currency": "coins", "amount": 1600 },
       "owned_by_default": false,
       "enabled": true,
       "look": { "tint": "#5b7fb8", "saturation": 0.2, "stripes": 1, "stripe_color": "#e8e4d8", "stripe_count": 2 }
@@ -153,7 +153,7 @@
       "category": "rope",
       "name_key": "COSMETIC_ROPE_CLIMBING",
       "rarity": "rare",
-      "price": { "currency": "coins", "amount": 1000 },
+      "price": { "currency": "coins", "amount": 2200 },
       "owned_by_default": false,
       "enabled": true,
       "look": { "tint": "#c23a2e", "saturation": 0.2, "stripes": 1, "stripe_color": "#f2efe6", "stripe_count": 3 }
