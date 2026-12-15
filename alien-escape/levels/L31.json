@@ -498,6 +498,44 @@
           "kind": 3,
           "start_angle_deg": 234.1,
           "speed_mult": 0.9
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 184.6,
+          "speed_mult": 1.05
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 164.2,
+          "speed_mult": 0.85
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 239.3,
+          "speed_mult": 1.2,
+          "pulse_phase_deg": 43
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 315.8,
+          "speed_mult": 1.25
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 194,
+          "speed_mult": 1.2,
+          "pulse_phase_deg": 207
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 1.9,
+          "speed_mult": 0.97
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 246.7,
+          "speed_mult": 0.9,
+          "wobble_phase_deg": 260
         }
       ],
       "items": []
@@ -587,6 +625,67 @@
           "kind": 15,
           "start_angle_deg": 86.5,
           "speed_mult": 0.97
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 5.7,
+          "speed_mult": 0.6,
+          "pulse_phase_deg": 102
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 43.5,
+          "speed_mult": 1.1,
+          "wobble_phase_deg": 60
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 278.8,
+          "speed_mult": 0.75
+        },
+        {
+          "kind": 16,
+          "start_angle_deg": 316.1,
+          "speed_mult": 0.7
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 154,
+          "speed_mult": 1.05
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 67.6,
+          "speed_mult": 0.55,
+          "pulse_phase_deg": 351
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 336.5,
+          "speed_mult": 0.7,
+          "wobble_phase_deg": 292
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 249.9,
+          "speed_mult": 0.55
+        },
+        {
+          "kind": 16,
+          "start_angle_deg": 249.7,
+          "speed_mult": 1.07
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 294.9,
+          "speed_mult": 0.75,
+          "pulse_phase_deg": 131
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 115.5,
+          "speed_mult": 0.7,
+          "wobble_phase_deg": 176
         }
       ],
       "items": [
@@ -676,6 +775,66 @@
           "kind": 5,
           "start_angle_deg": 316.1,
           "speed_mult": 1.05
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 15.7,
+          "speed_mult": 1.15,
+          "wobble_phase_deg": 58
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 162.9,
+          "speed_mult": 0.65
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 40.7,
+          "speed_mult": 1.25,
+          "wobble_phase_deg": 22
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 8.8,
+          "speed_mult": 1.2,
+          "wobble_phase_deg": 165
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 211.4,
+          "speed_mult": 1.15,
+          "pulse_phase_deg": 106
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 186.7,
+          "speed_mult": 0.7
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 332.3,
+          "speed_mult": 1.2
+        },
+        {
+          "kind": 17,
+          "start_angle_deg": 246.8,
+          "speed_mult": 0.8
+        },
+        {
+          "kind": 16,
+          "start_angle_deg": 45,
+          "speed_mult": 0.9
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 346.3,
+          "speed_mult": 1.9,
+          "pulse_phase_deg": 109
+        },
+        {
+          "kind": 16,
+          "start_angle_deg": 61.5,
+          "speed_mult": 1.15
         }
       ],
       "items": [
@@ -761,6 +920,77 @@
           "kind": 5,
           "start_angle_deg": 62.6,
           "speed_mult": 0.65
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 246,
+          "speed_mult": 1.2,
+          "wobble_phase_deg": 276
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 338.6,
+          "speed_mult": 1.15
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 180.4,
+          "speed_mult": 1.2,
+          "pulse_phase_deg": 224
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 52.6,
+          "speed_mult": 1.15
+        },
+        {
+          "kind": 17,
+          "start_angle_deg": 240.6,
+          "speed_mult": 1.2
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 5,
+          "speed_mult": 0.75,
+          "wobble_phase_deg": 35
+        },
+        {
+          "kind": 17,
+          "start_angle_deg": 346,
+          "speed_mult": 1.2
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 190.2,
+          "speed_mult": 0.7,
+          "pulse_phase_deg": 133
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 171.4,
+          "speed_mult": 1.07
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 263.5,
+          "speed_mult": 1.2
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 246.1,
+          "speed_mult": 1.1,
+          "wobble_phase_deg": 349
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 253.6,
+          "speed_mult": 1.05
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 160.7,
+          "speed_mult": 0.55,
+          "wobble_phase_deg": 1
         }
       ],
       "items": []
@@ -859,6 +1089,53 @@
           "kind": 16,
           "start_angle_deg": 358.9,
           "speed_mult": 0.6
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 216.9,
+          "speed_mult": 1.07
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 36.3,
+          "speed_mult": 1.2,
+          "pulse_phase_deg": 103
+        },
+        {
+          "kind": 17,
+          "start_angle_deg": 71.8,
+          "speed_mult": 1.65
+        },
+        {
+          "kind": 16,
+          "start_angle_deg": 170.1,
+          "speed_mult": 0.97
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 349.8,
+          "speed_mult": 1.85
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 78.1,
+          "speed_mult": 0.85
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 65,
+          "speed_mult": 0.75
+        },
+        {
+          "kind": 16,
+          "start_angle_deg": 132.4,
+          "speed_mult": 1.1
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 271.2,
+          "speed_mult": 0.85,
+          "pulse_phase_deg": 330
         }
       ],
       "items": [
@@ -955,6 +1232,60 @@
           "start_angle_deg": 349.2,
           "speed_mult": 1.07,
           "wobble_phase_deg": 215
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 256.5,
+          "speed_mult": 0.75
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 246.1,
+          "speed_mult": 1.15,
+          "pulse_phase_deg": 271
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 110.3,
+          "speed_mult": 0.9
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 209.8,
+          "speed_mult": 1.2,
+          "pulse_phase_deg": 287
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 210.9,
+          "speed_mult": 0.5,
+          "wobble_phase_deg": 117
+        },
+        {
+          "kind": 17,
+          "start_angle_deg": 314.1,
+          "speed_mult": 0.75
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 344.7,
+          "speed_mult": 0.75
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 356.5,
+          "speed_mult": 0.9,
+          "pulse_phase_deg": 79
+        },
+        {
+          "kind": 17,
+          "start_angle_deg": 319.3,
+          "speed_mult": 0.8
+        },
+        {
+          "kind": 16,
+          "start_angle_deg": 148.3,
+          "speed_mult": 0.85
         }
       ],
       "items": [
@@ -1065,6 +1396,54 @@
           "kind": 15,
           "start_angle_deg": 157,
           "speed_mult": 1.2
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 171.9,
+          "speed_mult": 1.85,
+          "wobble_phase_deg": 232
+        },
+        {
+          "kind": 17,
+          "start_angle_deg": 94.8,
+          "speed_mult": 0.55
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 84.3,
+          "speed_mult": 1.65
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 356.5,
+          "speed_mult": 0.5,
+          "wobble_phase_deg": 333
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 326,
+          "speed_mult": 0.75
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 355.4,
+          "speed_mult": 0.65,
+          "wobble_phase_deg": 78
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 222,
+          "speed_mult": 0.9
+        },
+        {
+          "kind": 16,
+          "start_angle_deg": 226.7,
+          "speed_mult": 1.85
+        },
+        {
+          "kind": 17,
+          "start_angle_deg": 174.8,
+          "speed_mult": 0.65
         }
       ],
       "items": [
@@ -1167,6 +1546,54 @@
           "kind": 17,
           "start_angle_deg": 86.5,
           "speed_mult": 1.1
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 138.1,
+          "speed_mult": 1.07
+        },
+        {
+          "kind": 17,
+          "start_angle_deg": 90.5,
+          "speed_mult": 0.7
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 202.2,
+          "speed_mult": 0.97
+        },
+        {
+          "kind": 17,
+          "start_angle_deg": 343.7,
+          "speed_mult": 0.55
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 31.7,
+          "speed_mult": 0.97
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 42.1,
+          "speed_mult": 1.1
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 193.9,
+          "speed_mult": 0.55,
+          "pulse_phase_deg": 73
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 149.5,
+          "speed_mult": 0.7,
+          "pulse_phase_deg": 88
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 141.4,
+          "speed_mult": 1.25,
+          "wobble_phase_deg": 227
         }
       ],
       "items": []
@@ -1263,6 +1690,54 @@
           "kind": 17,
           "start_angle_deg": 96.2,
           "speed_mult": 0.6
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 78.9,
+          "speed_mult": 0.97,
+          "pulse_phase_deg": 200
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 79.4,
+          "speed_mult": 1.65
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 354.8,
+          "speed_mult": 0.7
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 296,
+          "speed_mult": 2.05
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 220.3,
+          "speed_mult": 1.1
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 37.5,
+          "speed_mult": 0.6,
+          "pulse_phase_deg": 229
+        },
+        {
+          "kind": 7,
+          "start_angle_deg": 1.5,
+          "speed_mult": 2.05,
+          "wobble_phase_deg": 333
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 152.8,
+          "speed_mult": 0.85
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 215.3,
+          "speed_mult": 0.85
         }
       ],
       "items": [
@@ -1351,5 +1826,26 @@
       ]
     }
   ],
-  "density_d": 0.759
+  "density_d": 0.759,
+  "outer_density": {
+    "boost": 0.6,
+    "raise": 1,
+    "sizes": [
+      0,
+      8,
+      11,
+      11,
+      12,
+      15,
+      12,
+      14,
+      14,
+      13,
+      16,
+      15,
+      16,
+      16,
+      16
+    ]
+  }
 }

@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "latest_version": "2.0.4",
+  "min_version": "0.0.0",
+  "package": "com.amir.games.alienescape",
+  "remind_days": 3
+}
