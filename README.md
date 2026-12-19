@@ -1,6 +1,6 @@
-# Amir Games Content
+# Amir Games Studio Content
 
-Remote content for the Amir Games Android games. The games download these files at runtime, so content can change without a new app release.
+Remote content for the Amir Games Studio Android games. The games download these files at runtime, so content can change without a new app release.
 
 Games: Alien Escape, Ring Run, Rope Walker, Qalamkar. More Games lists also Baby Chaos 1 and Spinten.
 
