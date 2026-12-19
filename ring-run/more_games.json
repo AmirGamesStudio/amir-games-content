@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "alien-escape",
+      "name": "Alien Escape",
+      "package": "com.amir.games.alienescape",
+      "status": "available",
+      "icon": "shared/icons/alien-escape.png",
+      "icon_version": 1
+    },
+    {
+      "id": "baby-chaos-1",
+      "name": "Baby Chaos 1",
+      "package": "com.amir.games.babychaos1",
+      "status": "coming_soon",
+      "icon": "shared/icons/baby-chaos-1.png",
+      "icon_version": 1
+    },
+    {
+      "id": "rope-walker",
+      "name": "Rope Walker",
+      "package": "com.amir.games.ropewalker",
+      "status": "coming_soon",
+      "icon": "shared/icons/rope-walker.png",
+      "icon_version": 1
+    },
+    {
+      "id": "spinten",
+      "name": "Spinten",
+      "package": "com.amir.games.spinten",
+      "status": "coming_soon",
+      "icon": "shared/icons/spinten.png",
+      "icon_version": 1
+    },
+    {
+      "id": "qalamkar",
+      "name": "Qalamkar",
+      "package": "com.amir.games.qalamkar",
+      "status": "coming_soon",
+      "icon": "shared/icons/qalamkar.png",
+      "icon_version": 1
+    }
+  ]
+}
