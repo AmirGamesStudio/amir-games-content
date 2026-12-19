@@ -3,38 +3,53 @@
   "games": [
     {
       "id": "ring_run",
+      "name": "Ring Run",
       "title": "Ring Run",
       "package": "com.amir.games.ringrun",
       "status": "coming_soon",
-      "icon": "ring_run"
+      "icon": "ring_run",
+      "icon_path": "shared/icons/ring-run.png",
+      "icon_version": 1
     },
     {
-      "id": "baby_chaos",
-      "title": "Baby Chaos",
-      "package": "",
+      "id": "baby_chaos_1",
+      "name": "Baby Chaos 1",
+      "title": "Baby Chaos 1",
+      "package": "com.amir.games.babychaos1",
       "status": "coming_soon",
-      "icon": "baby_chaos"
+      "icon": "baby_chaos",
+      "icon_path": "shared/icons/baby-chaos-1.png",
+      "icon_version": 1
     },
     {
-      "id": "next_1",
-      "title": "",
-      "package": "",
+      "id": "rope_walker",
+      "name": "Rope Walker",
+      "title": "Rope Walker",
+      "package": "com.amir.games.ropewalker",
       "status": "coming_soon",
-      "icon": ""
+      "icon": "",
+      "icon_path": "shared/icons/rope-walker.png",
+      "icon_version": 1
     },
     {
-      "id": "next_2",
-      "title": "",
-      "package": "",
+      "id": "spinten",
+      "name": "Spinten",
+      "title": "Spinten",
+      "package": "com.amir.games.spinten",
       "status": "coming_soon",
-      "icon": ""
+      "icon": "",
+      "icon_path": "shared/icons/spinten.png",
+      "icon_version": 1
     },
     {
-      "id": "next_3",
-      "title": "",
-      "package": "",
+      "id": "qalamkar",
+      "name": "Qalamkar",
+      "title": "Qalamkar",
+      "package": "com.amir.games.qalamkar",
       "status": "coming_soon",
-      "icon": ""
+      "icon": "",
+      "icon_path": "shared/icons/qalamkar.png",
+      "icon_version": 1
     }
   ]
 }
