@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "_comment": "Generated from tools/content/more_games_plan.json. Icons: assets/ui/more_games/<icon>.png in the game.",
-  "slots": [
-    { "id": "alien_escape", "status": "available", "title": "Alien Escape", "package": "com.amir.games.alienescape", "icon": "alien_escape", "store_url": "market://details?id=com.amir.games.alienescape", "web_url": "https://play.google.com/store/apps/details?id=com.amir.games.alienescape" },
-    { "id": "ring_run", "status": "available", "title": "Ring Run", "package": "com.amir.games.ringrun", "icon": "ring_run", "store_url": "market://details?id=com.amir.games.ringrun", "web_url": "https://play.google.com/store/apps/details?id=com.amir.games.ringrun" },
-    { "id": "baby_chaos_1", "status": "available", "title": "Baby Chaos 1", "package": "com.amir.games.babychaos1", "icon": "baby_chaos_1", "store_url": "market://details?id=com.amir.games.babychaos1", "web_url": "https://play.google.com/store/apps/details?id=com.amir.games.babychaos1" },
-    { "id": "next_1", "status": "coming_soon" },
-    { "id": "next_2", "status": "coming_soon" }
+  "_comment": "Generated from tools/content/more_games_plan.json. Games in order; status available (Open button) or coming_soon (no button). image = feature graphic about 2:1 (1024x500), icon = square; PNG or JPG; paths under shared/ are read from the repository root. Raise image_version or icon_version when a picture is replaced. Fields: docs/CONTENT_SCHEMAS.md > more_games.json.",
+  "games": [
+    { "id": "alien-escape", "name": "Alien Escape", "package": "com.amir.games.alienescape", "status": "available", "icon": "shared/icons/alien-escape.png", "icon_version": 1, "image": "shared/feature-graphics/alien-escape.png", "image_version": 1 },
+    { "id": "ring-run", "name": "Ring Run", "package": "com.amir.games.ringrun", "status": "coming_soon", "icon": "shared/icons/ring-run.png", "icon_version": 1, "image": "shared/feature-graphics/ring-run.png", "image_version": 1 },
+    { "id": "baby-chaos-1", "name": "Baby Chaos 1", "package": "com.amir.games.babychaos1", "status": "coming_soon", "icon": "shared/icons/baby-chaos-1.png", "icon_version": 1, "image": "shared/feature-graphics/baby-chaos-1.png", "image_version": 1 },
+    { "id": "spinten", "name": "Spinten", "package": "com.amir.games.spinten", "status": "coming_soon", "icon": "shared/icons/spinten.png", "icon_version": 1, "image": "shared/feature-graphics/spinten.png", "image_version": 1 },
+    { "id": "qalamkar", "name": "Qalamkar", "package": "com.amir.games.qalamkar", "status": "coming_soon", "icon": "shared/icons/qalamkar.png", "icon_version": 1, "image": "shared/feature-graphics/qalamkar.png", "image_version": 1 }
   ]
 }
