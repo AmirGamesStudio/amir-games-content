@@ -4,7 +4,7 @@ Remote content for the Amir Games Studio Android games. The games download these
 
 Games: Alien Escape, Ring Run, Rope Walker, Qalamkar. More Games lists also Baby Chaos 1 and Spinten.
 
-Website: https://amirhosseinh73.github.io/
+Website: https://amirgamesstudio.github.io/
 
 ## Folder layout
 
@@ -34,10 +34,15 @@ Only folders that exist in the repo are used. Check the repo for the current lis
 
 ## How the games use it
 
-- Base URL: `https://raw.githubusercontent.com/amirhosseinh73/amir-games-content/main/`
+- Base URL: `https://raw.githubusercontent.com/AmirGamesStudio/amir-games-content/main/`
+- Alien Escape reads the same files through GitHub Pages: `https://amirgamesstudio.github.io/amir-games-content/`
 - Each game fetches its own folder at launch and then periodically.
 - Every file is validated. Priority: valid remote file, then the last good cached copy, then the copy bundled in the app. A broken file is ignored, so a bad upload does not crash the games.
 - Files are data only (JSON and images), never code.
+
+### Old app versions
+
+App versions released before the account move still read from the old repository (`amirhosseinh73/amir-games-content`). Do not delete or rename it. Until those versions are no longer in use, push every content change to both repositories.
 
 ## Icons (`shared/icons/`)
 
@@ -72,14 +77,14 @@ Only folders that exist in the repo are used. Check the repo for the current lis
 2. Commit to `main`.
 3. Open the raw URL in a browser to confirm it is live.
 4. Games pick it up on their next fetch (up to about 6 hours, or at next launch).
+5. Until old app versions are retired, repeat the change in the old repository too (see "Old app versions").
 
 ## Notes
 
 - Do not put secrets or personal data in this repo. It is public and the games read it.
-- GitHub is a third party that may see the player's IP address when files are fetched. This is mentioned in the privacy policy: https://amirhosseinh73.github.io/amir-games-privacy/
+- GitHub is a third party that may see the player's IP address when files are fetched. This is mentioned in the privacy policy: https://amirgamesstudio.github.io/amir-games-privacy/
 
 ## Contact
 
-- Email: amirhoseinh1373@gmail.com
-- GitHub: https://github.com/amirhosseinh73/
-- LinkedIn: https://www.linkedin.com/in/hassani-amirhossein/
+- Email: parisashafiee859@gmail.com
+- GitHub: https://github.com/AmirGamesStudio/
