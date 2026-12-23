@@ -40,16 +40,6 @@
       "icon": "",
       "icon_path": "shared/icons/spinten.png",
       "icon_version": 1
-    },
-    {
-      "id": "qalamkar",
-      "name": "Qalamkar",
-      "title": "Qalamkar",
-      "package": "com.amir.games.qalamkar",
-      "status": "coming_soon",
-      "icon": "",
-      "icon_path": "shared/icons/qalamkar.png",
-      "icon_version": 1
     }
   ]
 }
