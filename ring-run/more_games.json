@@ -32,14 +32,6 @@
       "status": "coming_soon",
       "icon": "shared/icons/spinten.png",
       "icon_version": 1
-    },
-    {
-      "id": "qalamkar",
-      "name": "Qalamkar",
-      "package": "com.amir.games.qalamkar",
-      "status": "coming_soon",
-      "icon": "shared/icons/qalamkar.png",
-      "icon_version": 1
     }
   ]
 }
