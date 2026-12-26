@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "games": [
     {
       "id": "alien-escape",
@@ -15,7 +15,7 @@
       "name": "Ring Run",
       "title": "Ring Run",
       "package": "com.amir.games.ringrun",
-      "status": "coming_soon",
+      "status": "available",
       "icon": "shared/icons/ring-run.png",
       "icon_version": 1
     },
