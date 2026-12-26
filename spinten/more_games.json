@@ -36,15 +36,6 @@
       "status": "coming_soon",
       "icon": "shared/icons/rope-walker.png",
       "icon_version": 1
-    },
-    {
-      "id": "qalamkar",
-      "name": "Qalamkar",
-      "title": "Qalamkar",
-      "package": "com.amir.games.qalamkar",
-      "status": "coming_soon",
-      "icon": "shared/icons/qalamkar.png",
-      "icon_version": 1
     }
   ]
 }
