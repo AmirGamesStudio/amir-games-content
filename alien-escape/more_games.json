@@ -1,12 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "games": [
     {
       "id": "ring_run",
       "name": "Ring Run",
       "title": "Ring Run",
       "package": "com.amir.games.ringrun",
-      "status": "coming_soon",
+      "status": "available",
       "icon": "ring_run",
       "icon_path": "shared/icons/ring-run.png",
       "icon_version": 1
