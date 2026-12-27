@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "enabled": true,
-  "latest_version": "1.3.11",
+  "latest_version": "1.3.12",
   "min_version": "0.0.0",
   "package": "com.amir.games.ringrun",
   "remind_days": 3
