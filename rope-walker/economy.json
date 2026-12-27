@@ -1,13 +1,28 @@
 {
-  "version": 1,
+  "version": 3,
   "_comment": "Generated from tools/content/economy_plan.json. Fields: docs/CONTENT_SCHEMAS.md > economy.json.",
-  "continues": { "max": 5, "free": 2, "prices": [50, 75, 100] },
+  "continues": {
+    "max": 5,
+    "free": 2,
+    "prices": [50, 75, 100],
+    "early_prices": [25, 40],
+    "early_ad": true,
+    "free_needs_remove_ads": true
+  },
   "level_reward": { "first_clear_coins": 20, "coins_per_star": 10, "boss_multiplier": 3, "boss_first_clear_crystals": 1 },
   "crystal_rewards": { "season_all_three_stars": 5 },
   "items": [
-    { "id": "wind_resist", "price_coins": 40, "unlock_level": 2, "duration_s": 20 },
-    { "id": "shoo_birds", "price_coins": 30, "unlock_level": 3, "duration_s": 12 },
-    { "id": "freeze_resist", "price_coins": 40, "unlock_level": 44, "whole_level": true }
+    { "id": "wind_resist", "price_coins": 60, "unlock_level": 2, "block_s": 12 },
+    { "id": "shoo_birds", "price_coins": 60, "unlock_level": 3, "block_s": 12 },
+    { "id": "freeze_resist", "price_coins": 70, "unlock_level": 44, "block_s": 12 },
+    { "id": "no_rain", "price_coins": 55, "unlock_level": 12, "block_s": 12 },
+    { "id": "no_fog", "price_coins": 40, "unlock_level": 21, "block_s": 12 },
+    {
+      "id": "continue_token",
+      "price_coins": 45,
+      "unlock_level": 1,
+      "bundles": [{ "count": 3, "price_coins": 120 }, { "count": 10, "price_coins": 350 }]
+    }
   ],
   "pre_level": { "arming": true, "max_per_item": 1 },
   "iap": [
@@ -23,6 +38,10 @@
       "grants": { "coins": 400, "crystals": 5, "cosmetic": "outfit_mountaineer" }
     }
   ],
+  "ad_offers": {
+    "coins_ad": { "amount": 30, "daily_cap": 3, "cooldown_s": 900 },
+    "crystals_ad": { "amount": 1, "daily_cap": 2, "cooldown_s": 14400 }
+  },
   "shop_ads": { "free_gift_share": 0.5, "daily_cap": 6, "coins_per_claim": 20, "cooldown_s": 600 },
   "interstitial": { "every_levels": 3, "min_gap_s": 180, "first_level": 4, "after_fail": false, "in_boss": false, "on_menu_return": true },
   "freeplay": { "continue_coins": 100, "continue_ad": true, "coins_per_100m": 4, "coins_cap": 120 }

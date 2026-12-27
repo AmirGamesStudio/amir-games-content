@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "_comment": "Generated from tools/content/cosmetics_plan.json. Skins per category (character, outfit, stick, rope); a price of 0 is owned from the start; an entry whose files are missing shows Coming soon. Fields: docs/CONTENT_SCHEMAS.md > cosmetics.json.",
   "items": [
     {
